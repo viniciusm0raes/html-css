@@ -1,4 +1,4 @@
-## [HTML5 / CSS3 do Curso em Vídeo](https://www.youtube.com/c/CursoemV%C3%ADdeo/search?query=html5%20e%20css3)
+# [HTML5 / CSS3 do Curso em Vídeo](https://www.youtube.com/c/CursoemV%C3%ADdeo/search?query=html5%20e%20css3)
 
 ### [Exercícios HTML5 / CSS3 - Módulo I](https://youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n&si=12jcCpJXLhRQeIst)
 ***
